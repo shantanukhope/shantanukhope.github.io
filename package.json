@@ -1,0 +1,10 @@
+{
+  "name": "shantanu-portfolio",
+  "version": "1.0.0",
+  "description": "Premium Cybersecurity & DevOps Portfolio for Shantanu Khope",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "dependencies": {}
+}
